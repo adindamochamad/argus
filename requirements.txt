@@ -1,0 +1,15 @@
+# Core pipeline is stdlib-only by design (deterministic demos, no rate limits).
+python-dotenv>=1.0
+
+# Narrator LLM polish (AI/ML API + Featherless are OpenAI-compatible)
+openai>=1.30
+
+# Dashboard
+streamlit>=1.35
+plotly>=5.22
+
+# Dev
+pytest>=8.0
+
+# Band platform (verified on PyPI: author band.ai, v1.0.0, 2026-06-11)
+band-sdk>=1.0.0

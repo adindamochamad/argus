@@ -1,0 +1,15 @@
+# Register each ARGUS agent at app.band.ai, then copy this file to
+# agent_config.yaml and fill in the credentials. agent_config.yaml is
+# gitignored.
+argus-canary:
+  agent_id: ""
+  api_key: ""
+argus-drift:
+  agent_id: ""
+  api_key: ""
+argus-broker:
+  agent_id: ""
+  api_key: ""
+argus-narrator:
+  agent_id: ""
+  api_key: ""
